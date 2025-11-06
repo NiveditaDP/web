@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume — Nivedita D Purad</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body{
+      margin:0;
+      font-family:Inter,Arial,sans-serif;
+      background:url("https://images.unsplash.com/photo-1563291074-2bf8677ac0e5?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE1fHx8ZW58MHx8fHx8");
+      background-attachment:fixed;
+    }
+    .overlay{
+      background:rgba(255,255,255,0.9);
+      min-height:100vh;
+      padding:40px 20px;
+    }
+    .header{
+      text-align:center;
+      margin-bottom:30px;
+    }
+    .header .name{
+      font-size:42px;
+      font-weight:700;
+      font-family:'Playfair Display',serif;
+      color:#0b2545;
+      margin-bottom:8px;
+    }
+    .header .subtitle{
+      color:#475569;
+      font-size:16px;
+    }
+    .container{
+      max-width:1100px;
+      margin:0 auto;
+      display:grid;
+      grid-template-columns:300px 1fr;
+      gap:20px;
+      background:white;
+      border-radius:15px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+      overflow:hidden;
+    }
+    /* Left Sidebar */
+    .sidebar{
+      background:linear-gradient(180deg,#6b8bff,#6bffb1);
+      color:white;
+      padding:30px 20px;
+    }
+    .contact{
+      font-size:14px;
+      line-height:1.6;
+    }
+    .contact strong{display:block;margin-top:10px;font-size:15px}
+    .social{
+      margin-top:30px;
+      text-align:center;
+    }
+    .social a{
+      margin:0 8px;
+      font-size:24px;
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+    }
+    .social a:hover{color:#0b2545}
+    /* Right Content */
+    .content{
+      padding:30px;
+    }
+    h2{
+      color:#0b2545;
+      border-bottom:3px solid #6b8bff;
+      padding-bottom:4px;
+      margin-top:0;
+    }
+    .section{margin-bottom:20px}
+    ul{margin:8px 0 0 20px}
+    .back{text-align:center;margin-top:20px}
+    .back a{
+      padding:10px 16px;
+      border-radius:10px;
+      background:linear-gradient(90deg,#ff6b6b,#6b8bff);
+      color:white;
+      text-decoration:none;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <!-- Name & subtitle at the top, centered -->
+    <div class="header">
+      <div class="name">NIVEDITA D PURAD</div>
+      <div class="subtitle">Email: niveditapurad2468@gmail.com • Phone: +91 7892******</div>
+    </div>
+
+    <div class="container">
+      <!-- Sidebar with contact -->
+      <aside class="sidebar">
+        <div class="contact">
+          <strong>Email</strong>
+          niveditapurad2468@gmail.com
+          <strong>Phone</strong>
+          +91 7892******
+          <strong>Location</strong>
+          Karnataka, India
+        </div>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/nivedita-d-purad" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/NiveditaDP" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="content">
+        <div class="section">
+          <h2>Education</h2>
+          <p><strong>B.E. in Computer Science</strong>, SKSVMACET, Laxmeshwar (2023–2027)<br>CGPA (4th sem): 8.5</p>
+          <p><strong>PUC</strong>, Janata Shikshana Samiti, Dharwad (2023)<br>Percentage: 78%</p>
+          <p><strong>SSLC</strong>, Kendriya Vidyalaya, Haveri (2021)<br>Percentage: 80%</p>
+        </div>
+
+        <div class="section">
+          <h2>Project Experience</h2>
+          <p><strong>AI Interview Assistance Coach</strong><br>Helps job seekers prepare effectively for interviews by improving communication skills and allowing mock interviews.</p>
+          <p><strong>Speech to Text Transaction for Indian Languages</strong><br>Web app to convert spoken Indian languages into text and translate into English, solving transcription and translation challenges.</p>
+        </div>
+
+        <div class="section">
+          <h2>Certificates</h2>
+          <ul>
+          <li>C Training Completion Certificate</li>
+          <li>Participation in “Hack to Future” — Gogte Institute of Technology</li>
+          <li>Participation in “WAVE 2.0” — Basveshwar Engineering College</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>Skills & Interests</h2>
+          <p><strong>Technical Skills:</strong> C, HTML, CSS</p>
+          <p><strong>Interests:</strong> Art, Badminton, Throwball</p>
+          <p><strong>Languages:</strong> English, Kannada, Hindi</p>
+        </div>
+
+        <div class="back">
+          <a href="index.html">← Back to Homepage</a>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
